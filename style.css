@@ -1,0 +1,67 @@
+
+
+
+.img{
+height: 10px;
+width: 50%;
+margin-top: 20px;
+
+
+    display: inline-block;
+}
+#uy{
+
+margin-left: 90px;
+height: 400px;
+width: 80%;
+
+text-align: center;
+}
+.login{
+display: inline-block;
+
+justify-items: center;
+text-align: center;
+
+
+
+}
+
+#q1{
+text-align:left;
+width: 35%;
+height: 15PX;
+}
+#q2{
+text-align: left;
+width: 35%;
+height: 15PX;
+}
+#q3{
+width: 35%;
+text-align: center;
+background-color: rgb(12, 179, 245);
+color: beige;
+height: 20px;
+border-radius: 10px;
+
+}
+
+.main{
+
+margin-top: 100px;
+display: flex;
+justify-content: space-around;
+
+}
+
+
+
+
+
+
+
+
+
+
+
